@@ -232,13 +232,15 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
   cout << "EventNo:  " << eventNum << endl;
   
   uint32_t nmodules = moduleIndex.maxModulesCount();
-  std::vector<uint32_t> cbIdx(0), ECONDidx(0), nErx(0), SLinkIdx(0), fedID(0);
+  std::vector<uint32_t> cbIdx(0), ECONDidx(0), nErx(0), enableErx(0), SLinkIdx(0), fedID(0);
   std::vector<bool> econdPassThrough;
   const auto& config = iSetup.getData(configToken_);
   for(size_t i = 0; i < nmodules; i++){
     cbIdx.push_back(moduleInfo_view[i].captureblock());
     ECONDidx.push_back(moduleInfo_view[i].econdidx());
     nErx.push_back(moduleIndex.getNumERxs(moduleInfo_view[i].fedid(), moduleInfo_view[i].econdidx()));
+    const auto& fedConfig = config.feds[moduleInfo_view[i].fedid()];
+    enableErx.push_back(fedConfig.econds[moduleInfo_view[i].econdidx()].enabledErx);
     const auto& econdConfig = config.feds[moduleInfo_view[i].fedid()].econds[moduleInfo_view[i].econdidx()];
     econdPassThrough.push_back(econdConfig.passthrough);
     SLinkIdx.push_back(moduleInfo_view[i].slinkidx());
@@ -275,8 +277,6 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
   
   std::vector<hgcal::econd::ERxData> allERxData(TotalERx);
   std::vector<hgcal::econd::ERxChannelEnable> enableMaps(TotalERx, hgcal::econd::ERxChannelEnable(37,false));
-
-  std::vector<uint8_t> econd_status(12, hgcal::backend::ECONDPacketStatus::InactiveECOND); //for CB 
 
   for (int32_t i = 0; i < ndenseIndices && digis.isValid(); i++) {
     //uint16_t TOT = digis_view.tot()[i];
@@ -327,7 +327,7 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
       //allERxData.at(eRxNum).meta.push_back(moduleInfo_view.captureblockidx()[modInfoIdx]);
     }
     else{
-      enableMaps.at(eRxNum).at(chIdx) = true;
+      
       allERxData.at(eRxNum).tctp.push_back(digis_view.tctp()[i]);
       allERxData.at(eRxNum).adc.push_back(digis_view.adc()[i]);
       allERxData.at(eRxNum).adcm.push_back(digis_view.adcm1()[i]);
@@ -335,6 +335,13 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
       allERxData.at(eRxNum).tot.push_back(compressToT(digis_view.tot()[i]));
       allERxData.at(eRxNum).passZS.push_back((digis_view.adc()[i] > adc_Thr ? true : false));
       allERxData.at(eRxNum).passZSm1.push_back((digis_view.adcm1()[i] > adcm1_Thr ? true : false));
+      if(digis_view.adc()[i] > adc_Thr)
+        enableMaps.at(eRxNum).at(chIdx) = true;
+      else if(digis_view.adc()[i] == 0 and compressToT(digis_view.tot()[i]) != 0){
+        enableMaps.at(eRxNum).at(chIdx) = true;
+      }
+      else 
+        enableMaps.at(eRxNum).at(chIdx) = false;
       
     }
 
@@ -387,7 +394,7 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
 
 
     struct ECONDGroup {
-      uint32_t econdID, cbID, slinkID, FedId, eRxNum, CBbx, CBL1A, CBOrbit;
+      uint32_t econdID, cbID, slinkID, FedId, eRxNum, EnableErx, CBbx, CBL1A, CBOrbit;
       uint16_t pLoad, econdBX, econdL1A;
       uint8_t econdOrbit;
       bool pThrough;
@@ -409,6 +416,7 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
         group.slinkID   = SLinkIdx[i];
         group.FedId     = fedID[i];
         group.eRxNum    = nErx[i];
+        group.EnableErx = enableErx[i];
         group.pLoad     = payloadLength[i];
         group.econdBX    = BX[i];
         group.econdL1A   = L1A[i];
@@ -453,6 +461,7 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
     //std::vector<uint16_t> old_ploadLength = payloadLength;
 
     std::vector<uint32_t> newERxNum;
+    std::vector<uint32_t> newEnableErx;
     std::vector<uint32_t> newECONDid;
     std::vector<uint32_t> newCaptureBlockID;
     std::vector<uint32_t> newSLinkID;
@@ -472,6 +481,7 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
     std::vector<bool> new_passThrough;
 
     newERxNum.reserve(nErx.size());
+    newEnableErx.reserve(enableErx.size());
     newECONDid.reserve(ECONDidx.size());
     newCaptureBlockID.reserve(cbIdx.size());
     newSLinkID.reserve(SLinkIdx.size());
@@ -493,6 +503,7 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
 
         // Add group information
         newERxNum.push_back(group.eRxNum);
+        newEnableErx.push_back(group.EnableErx);
         newECONDid.push_back(group.econdID);
         newCaptureBlockID.push_back(group.cbID);
         newSLinkID.push_back(group.slinkID);
@@ -521,6 +532,7 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
     }
 
     nErx = std::move(newERxNum);
+    enableErx = std::move(newEnableErx);
     ECONDidx = std::move(newECONDid);
     cbIdx = std::move(newCaptureBlockID);
     SLinkIdx = std::move(newSLinkID);
@@ -540,7 +552,7 @@ void rawDataProducer_repacked::produce(edm::Event& iEvent, const edm::EventSetup
   //oooooooooOOOOOOOOOOOOOOOOOOOo==================oooooooooooOOOOOOOOOOOOOOOOOOOOO
 
 struct ECONDInfo {
-    uint32_t nErx;
+    uint32_t nErx, enableErx;
     uint16_t payloadLength, ECOND_BX, ECOND_L1A;
     uint8_t ECOND_Orbit;
     bool passThrough;
@@ -560,6 +572,7 @@ for (size_t i = 0; i < nErx.size(); ++i) {
 
     //info.slinkID      = SLinkIdx[i];
     info.nErx         = nErx[i];
+    info.enableErx = enableErx[i];
     info.payloadLength = payloadLength[i];
     info.passThrough  = econdPassThrough[i];
     info.ECOND_BX     = BX[i];
@@ -569,16 +582,74 @@ for (size_t i = 0; i < nErx.size(); ++i) {
     info.StartIndex = StartIndex;
     info.rowIndex   = i;
 
-    auto result = fedMap[fedID[i]][cbIdx[i]].emplace(
-        ECONDidx[i], info
-    );
+    fedMap[fedID[i]][cbIdx[i]].emplace(ECONDidx[i], info);
+    //auto result = fedMap[fedID[i]][cbIdx[i]].emplace(
+    //    ECONDidx[i], info
+    //);
 
-    if (!result.second) {
-        throw std::runtime_error("Duplicate ECOND ID within FED/CB");
-    }
+    //if (!result.second) {
+    //    throw std::runtime_error("Duplicate ECOND ID within FED/CB");
+    //}
 
     StartIndex += nErx[i];
 }
+
+//oooooooOOOOOOOOOOOOOOOOOOOOOOOOOo========= Payload Calculation =========OOOOOOOOOOOOOOoooooooooooooooo
+std::vector<uint32_t> payloadCalculationVec;
+payloadCalculationVec.clear();
+std::vector<uint32_t> eRxDataVec;
+for (const auto& fedPair : fedMap) {
+  for (const auto& cbPair : fedPair.second) {
+    for (const auto& econdPair : cbPair.second) {
+      eRxDataVec.clear();
+      uint32_t econd = econdPair.first;
+      const auto& info = econdPair.second;
+      //if(info.payloadLength > 469) {
+      //    //throw std::runtime_error("Payload length exceeds maximum allowed size for ECOND packet");
+      //  continue;  //skip ECOND which exceeds maximum payload length
+      //}
+
+      for (size_t j = 0; j < info.nErx; ++j) {
+
+                if((info.enableErx >> j & 1) == 0){
+                  LogDebug("[Packer]") << "Skipping eRx=" << j << " for ECON-D " << econd
+                                        << " @ FED=" << fedPair.first;
+                  continue;
+                }
+                size_t eRxIndex = info.StartIndex + j;
+
+                const auto& erxData = allERxData.at(eRxIndex);
+                const auto& enabledChannels = enableMaps.at(eRxIndex);
+
+                bool eRxPresent = std::any_of(enabledChannels.begin(),
+                                              enabledChannels.end(),
+                                              [](bool enabled) { return enabled; }
+                                              );
+                bool bitE;
+                if (!eRxPresent) {
+                  bitE = false;
+                  const auto eRxheader = hgcal::econd::eRxSubPacketHeader(0, 0, bitE, cm0[eRxIndex], cm1[eRxIndex], enabledChannels);  //eRx Header for each eRX
+                  eRxDataVec.push_back(eRxheader[0]);                    
+                } else{       
+                    const auto eRxheader = hgcal::econd::eRxSubPacketHeader(0, 0, bitE, cm0[eRxIndex], cm1[eRxIndex], enabledChannels);  //eRx Header for each eRX
+                    eRxDataVec.push_back(eRxheader[0]);      
+                    eRxDataVec.push_back(eRxheader[1]);
+                          
+                    const auto erx_chan_data = hgcal::econd::produceERxData(enabledChannels, erxData,  false, info.passThrough);  //eRx data for each eRX
+                    for(size_t ch = 0; ch < erx_chan_data.size(); ++ch){
+                      eRxDataVec.push_back(erx_chan_data[ch]);
+                    }
+                  }
+      } //eRx loop ending
+
+      payloadCalculationVec.push_back(eRxDataVec.size()+1);
+    }
+  }
+    
+}
+
+
+
 
 
 std::vector<uint32_t> econdPacket{0};  
@@ -596,7 +667,10 @@ bool charMode = false;
 uint8_t econCrc = 0;
 uint32_t padding = 0;
 uint32_t cbIdxCounter = 0;
-//std::vector<uint8_t> econd_status(12, hgcal::backend::ECONDPacketStatus::InactiveECOND);
+uint32_t econdCounter = 0;
+
+std::vector<uint8_t> econd_status(12, hgcal::backend::ECONDPacketStatus::InactiveECOND); //for CB (Actcive ECOND ststus)
+
 struct SLinkPacketInfo {
     uint32_t fedId;
     std::vector<unsigned char> packet;
@@ -609,11 +683,10 @@ for (const auto& fedPair : fedMap) {
     uint32_t fed = fedPair.first;
 
     for (const auto& cbPair : fedPair.second) {
-        //econd_status.clear();
+        econd_status.assign(12,static_cast<uint8_t>(hgcal::backend::ECONDPacketStatus::InactiveECOND));
         uint32_t cb = cbPair.first;
         for(size_t enableEcon = 0; enableEcon < cbPair.second.size(); enableEcon++){
-          econd_status[enableEcon] = hgcal::backend::ECONDPacketStatus::Normal;
-          //econd_status[1]     = hgcal::backend::ECONDPacketStatus::Normal;
+          econd_status[enableEcon] = static_cast<uint8_t>(hgcal::backend::ECONDPacketStatus::Normal);
         }
 
         auto cbHeader = hgcal::backend::buildCaptureBlockHeader(cbBX[cbIdxCounter],
@@ -635,14 +708,15 @@ for (const auto& fedPair : fedMap) {
 
             const auto& info = econdPair.second;
 
-            if(info.payloadLength > 469) {
-                throw std::runtime_error("Payload length exceeds maximum allowed size for ECOND packet");
-              continue;  //skip ECOND which exceeds maximum payload length
-
-            }
+            //if(info.payloadLength > 469) {
+            //  //throw cms::Exception("Payload Length")
+            //  //<< "Payload length exceeds maximum allowed size for ECOND packet";
+            //  continue;  //skip ECOND which exceeds maximum payload length
+//
+            //}
 
             auto econdHeader = hgcal::econd::eventPacketHeader(header,
-                                                               info.payloadLength, 
+                                                               payloadCalculationVec[econdCounter],//info.payloadLength, 
                                                                info.passThrough,
                                                                true,
                                                                ht,
@@ -659,8 +733,14 @@ for (const auto& fedPair : fedMap) {
             econdHeader[1] |= (econCrc & hgcal::ECOND_FRAME::EHCRC_MASK) << hgcal::ECOND_FRAME::EHCRC_POS;
             econdPacket.push_back(econdHeader[0]);  //filling EcondHeaders
             econdPacket.push_back(econdHeader[1]);                                                              
-
+            
             for (size_t j = 0; j < info.nErx; ++j) {
+
+                if((info.enableErx >> j & 1) == 0){
+                  LogDebug("[Packer]") << "Skipping eRx=" << j << " for ECON-D " << econd
+                                        << " @ FED=" << fedPair.first;
+                  continue;
+                }
 
                 size_t eRxIndex = info.StartIndex + j;
 
@@ -691,7 +771,7 @@ for (const auto& fedPair : fedMap) {
                       CRC_calc.push_back(erx_chan_data[ch]);
                     }
                   }
-                } //eRx loop ending
+              } //eRx loop ending
 
         crcvec.assign(CRC_calc.begin(), CRC_calc.end());
         std::transform(crcvec.begin(), crcvec.end(), crcvec.begin(), [](uint32_t w) {
@@ -715,11 +795,9 @@ for (const auto& fedPair : fedMap) {
         }else{
           econdPacket.push_back(crc32);
         }
-
-        //cout << "Calculate Payload Length: " << CRC_calc.size() << "  ECOND Payload Length: " << info.payloadLength  << endl;
-
+        //cout << "Payload Calculated: " << CRC_calc.size() + 1 << "  Payload from ECOND: " << payloadCalculationVec[econdCounter] << " Difference: " << CRC_calc.size() + 1 - payloadCalculationVec[econdCounter] << endl;
         CRC_calc.clear();
-
+        econdCounter++;
         } // ECOND loop ending
     } // CB loop ending
 
