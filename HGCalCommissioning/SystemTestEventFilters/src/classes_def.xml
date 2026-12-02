@@ -1,0 +1,29 @@
+<lcgdict>
+  
+  <class name="hgcal::metadata::HGCalMetaData"  ClassVersion="10">
+    <version ClassVersion="10" checksum="2590785195"/>
+  </class>
+  <class name="edm::Wrapper<hgcal::metadata::HGCalMetaData>"/>
+  
+  <class name="HGCalTestSystemMetadataBase" ClassVersion="10">
+    <version ClassVersion="10" checksum="1344525287"/>
+  </class>
+  
+  <class name="HGCalTestSystemTrigTime"  ClassVersion="12">
+    <version ClassVersion="12" checksum="3075993567"/>
+  </class>
+  <class name="edm::Wrapper<HGCalTestSystemTrigTime>"/>
+  <class name="std::vector<HGCalTestSystemTrigTime>"/>
+  <class name="edm::Wrapper<std::vector<HGCalTestSystemTrigTime> >"/>
+  
+  <class name="HGCalTestSystemMCP"  ClassVersion="12">
+    <version ClassVersion="12" checksum="4284148127"/>
+  </class>
+  <class name="edm::Wrapper<HGCalTestSystemMCP>"/>
+
+  <class name="HGCalTestSystemTimingIn"  ClassVersion="11">
+    <version ClassVersion="11" checksum="1803616959"/>
+  </class>
+  <class name="edm::Wrapper<HGCalTestSystemTimingIn>"/>
+  
+</lcgdict>

@@ -1,0 +1,108 @@
+image: gitlab-registry.cern.ch/cms-cloud/cmssw-docker/al9-cms
+
+#use CMS CAT templates
+#for more details refer to https://cms-analysis.docs.cern.ch/code/container_image_ci_templates/
+include:
+  - project: 'cms-analysis/general/container-image-ci-templates'
+    file:
+      - 'kaniko-image.gitlab-ci.yml'
+#      - 'skopeo.gitlab-ci.yml'
+
+
+
+stages:
+- Build docker
+- Static analysis
+
+#
+# Build docker: compilation success will be re-inforced when building the image
+#
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "push"
+    - when: never
+
+.build_docker_template:
+  extends: .build_kaniko
+  stage: Build docker
+  tags:
+    - cvmfs
+  variables:
+    CONTEXT_DIR: ""
+    DOCKER_FILE_NAME: "docker/Dockerfile"
+    GIT_SUBMODULE_STRATEGY: recursive
+    ACCELERATED_IMAGE: "false"
+    SCAN_IMAGE: "false"
+    PUSH_IMAGE: "false"
+    REGISTRY_IMAGE_PATH: ${CI_REGISTRY_IMAGE}:latest
+    BUILD_ARGS: "GITLAB_TOKEN=${MYGITLABTOKEN} HGCALCOMM_BRANCH=${CI_COMMIT_BRANCH}"
+
+#implements docker building: image is pushed for the main branch
+build_docker:
+  extends: .build_docker_template
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+      variables:
+        PUSH_IMAGE: "true"
+    - when: always
+
+#tag the image (commented as we're publishing with a fixed tag for master)
+#tag_image:
+#  extends: .tag_skopeo
+#  stage: Build docker
+#  needs: [build_docker]
+#  variables:
+#    IMAGE_ORIGIN_TAG: "${CI_REGISTRY_IMAGE}:${CI_COMMIT_SHORT_SHA}"
+#    IMAGE_DESTINATION_TAG: "${CI_REGISTRY_IMAGE}:latest"
+#  rules:
+#    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+
+#
+# Static analysis
+#
+.python_requirements:
+  tags:
+    - cvmfs
+  before_script:
+    - shopt -s expand_aliases
+    - set +u && source /cvmfs/cms.cern.ch/cmsset_default.sh; set -u
+    - python3 --version
+    - python3 -m pip install --upgrade pip
+    - python3 -m venv dev
+    - source dev/bin/activate
+    - python3 -m pip install mypy black
+
+
+code-checks:
+  stage: Static analysis
+  only: 
+    - merge_requests
+  extends: .python_requirements
+  needs: []
+  script:
+    - python3 -m mypy ./LocalCalibration/scripts/*.py
+  allow_failure: false
+
+
+code-formats:
+  stage: Static analysis
+  only: 
+    - merge_requests
+  extends: .python_requirements
+  needs: []
+  script:
+  - black ./LocalCalibration/scripts/ --check --verbose --diff --color
+  - black ./LocalCalibration/python/ --check --verbose --diff --color
+  allow_failure: true
+
+
+# FIXME : use the apptainer in master
+#run-workflows:
+#  stage: Run workflows
+#  only: 
+#    - merge_requests
+#  script:    
+#    - runTheMatrix.py -w standard --ibeos -l 77
+#  allow_failure: true
+
