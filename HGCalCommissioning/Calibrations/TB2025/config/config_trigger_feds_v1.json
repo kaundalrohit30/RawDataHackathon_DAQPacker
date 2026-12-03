@@ -1,0 +1,8 @@
+{
+    "*": {
+        "tdaqHeaderMarker" : "0xcafecafe",
+        "tdaqFlag" : [1],
+        "neconts" : [12],
+        "econtSwapOffset" : [0, 0, 0 ,0,0,0,0,0,0,0,0,0]
+    }
+}

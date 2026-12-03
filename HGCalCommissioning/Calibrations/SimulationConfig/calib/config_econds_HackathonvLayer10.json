@@ -1,0 +1,13394 @@
+{
+  "ML-F3W-000000000903": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000905": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000901": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000890": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-000000000894": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000876": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000893": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000900": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000904": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000889": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000881": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000863": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000864": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000872": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000869": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000885": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000000000895": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000865": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000866": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000873": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000870": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000896": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000868": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000891": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000000000882": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000000000878": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000874": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000897": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000892": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000888": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000899": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000883": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000879": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000875": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000898": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000000000887": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000871": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000884": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000000000902": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-000000000877": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000862": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000880": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000000000886": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-000000000861": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-000000000867": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000000000908": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000000000906": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000000000907": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000917": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000929": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000918": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000922": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000923": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000924": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000916": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000944": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-000000000915": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000937": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000949": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000000000954": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000945": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000941": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000938": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000000000950": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-000000000942": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000946": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000940": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000000000955": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000948": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000936": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000910": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000912": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000914": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000000000930": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000931": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000932": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000933": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000000000934": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000928": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000927": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000000000926": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000952": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000921": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000920": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000000000935": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000947": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000951": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000953": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000000000956": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000000000919": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-000000000909": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-000000000925": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000000000943": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000000000939": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000911": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000000000913": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-000100000877": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000880": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000875": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000870": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000905": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000100000886": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000881": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000876": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000900": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000884": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000885": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000879": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000100000907": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000874": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000899": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000864": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000865": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000871": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-000100000867": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000890": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000889": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000888": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000100000878": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000883": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000903": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000891": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000904": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000100000887": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000866": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000872": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000868": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000100000902": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000901": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000869": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000873": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000100000882": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000100000906": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000892": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000100000908": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000893": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000862": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000896": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-000100000861": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-000100000894": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000100000895": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000897": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000898": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000863": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000100000934": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000100000930": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000100000935": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000939": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000922": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000944": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000100000956": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-000100000925": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000929": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000933": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000100000955": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000940": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000100000926": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000932": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000952": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000928": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000951": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000948": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000937": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000924": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-000100000942": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000941": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000946": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000100000950": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000938": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000949": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000923": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000927": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000931": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000947": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000936": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000953": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000100000954": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000100000945": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000914": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000100000943": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000913": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000917": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000921": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000916": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000920": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-000100000915": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000919": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000910": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000911": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000100000912": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-000100000909": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000100000918": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-000200000877": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-000200000861": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000870": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000876": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000875": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000869": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000868": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000874": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000200000908": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000888": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000891": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000200000895": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000871": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000905": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000903": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000899": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000200000887": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-000200000867": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000872": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000200000902": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000200000878": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000890": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000893": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000897": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000898": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-000200000894": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000865": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000863": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000200000906": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000901": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000889": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000892": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000896": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000200000886": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000885": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000884": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000883": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000200000882": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000864": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000862": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000200000907": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000904": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000900": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000881": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000880": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000879": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000873": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000866": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-000200000915": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000928": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000914": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000920": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000916": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000200000950": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000949": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000947": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000200000930": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000921": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000917": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-000200000954": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000952": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000951": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000931": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000200000926": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000918": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000200000955": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000953": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000932": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000927": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000922": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000200000956": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000933": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000923": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-000200000934": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000929": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000924": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-000200000925": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000200000935": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000936": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000948": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000938": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-000200000942": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000940": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000937": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000939": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000913": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-000200000909": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000912": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000919": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-000200000910": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-000200000911": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000941": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-000200000943": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000944": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000945": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-000200000946": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-100000000861": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000893": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-100000000867": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000862": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000865": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000868": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000866": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000901": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000904": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000905": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000885": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000881": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-100000000877": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100000000902": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100000000906": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100000000907": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000872": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100000000908": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000874": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100000000878": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100000000882": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100000000887": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000891": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000896": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100000000886": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000871": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000870": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000873": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000869": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000864": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100000000895": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000899": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000875": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000879": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000900": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000883": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000863": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000903": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000884": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000880": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000876": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-100000000894": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000890": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000888": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000889": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000892": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000897": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000898": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000939": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000938": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000936": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100000000950": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100000000943": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000952": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000949": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000941": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000945": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000944": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000946": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-100000000942": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000937": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100000000954": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100000000955": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000940": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000948": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000932": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000931": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000914": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-100000000915": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000916": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000917": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000918": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000922": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000923": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000924": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000933": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-100000000925": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000910": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-100000000909": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000919": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000920": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000921": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100000000926": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000927": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000928": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000929": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100000000912": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100000000934": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100000000930": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000947": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000951": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100000000935": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100000000953": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100000000956": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000913": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100000000911": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000899": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100100000882": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000893": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000900": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000901": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100100000902": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000897": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000898": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100100000908": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000885": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000880": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000875": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100100000886": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000873": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000881": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000889": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000868": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000872": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000866": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100100000887": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000888": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000869": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000884": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000890": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000862": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-100100000861": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000874": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000879": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-100100000877": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000905": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000863": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-100100000894": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-100100000867": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000883": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000892": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000891": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000876": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100100000906": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000904": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000903": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000871": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100100000907": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100100000895": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100100000878": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000870": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000865": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000864": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000896": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000929": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-100100000925": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000933": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100100000950": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000910": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100100000955": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100100000956": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100100000943": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000918": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000921": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000914": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100100000934": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000920": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000912": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000911": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100100000913": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000953": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000916": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000919": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100100000917": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000952": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000928": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100100000954": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000940": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000924": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000944": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000939": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100100000935": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100100000930": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-100100000909": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100100000926": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000951": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000948": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000922": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000937": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-100100000915": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000945": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000932": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000936": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000923": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000938": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000949": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000927": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000947": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000931": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000941": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100100000946": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-100100000942": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-100200000894": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000898": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000883": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100200000882": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000866": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000864": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000862": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000881": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000880": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000879": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000873": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000884": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000872": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-100200000861": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-100200000877": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000876": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000875": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000874": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000870": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000869": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000868": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-100200000867": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000871": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000885": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100200000878": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000863": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100200000902": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100200000886": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000890": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000893": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000897": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100200000906": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000901": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000892": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000896": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100200000907": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000904": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000889": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100200000887": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000888": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000891": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100200000895": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100200000908": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000905": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000903": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000899": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000900": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000865": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000918": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100200000926": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000931": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000951": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000921": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100200000954": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000917": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100200000955": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000952": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000953": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-B3W-100200000925": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000927": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000922": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100200000956": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000933": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000928": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000923": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-L3W-100200000934": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000929": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000924": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100200000943": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000932": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000947": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100200000930": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000949": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000948": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000944": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000946": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000911": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000910": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-B1W-100200000909": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-53W-100200000942": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000941": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000940": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000939": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000913": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000945": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000919": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-R1W-100200000915": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000938": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-R3W-100200000950": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000937": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F3W-100200000936": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ML-F2W-100200000935": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F2W-100200000914": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000920": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000916": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "MH-F1W-100200000912": {
+    "headerMarker": "0x154",
+    "passthrough": 1,
+    "Gain": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CalibrationSC": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+    "0": {
+        "mismatchPassthroughMode": 1,
+        "cbHeaderMarker": "0x7f",
+        "slinkHeaderMarker": "0x55",
+        "econds": ["MH-F2W-CNT0063", "MH-F2W-CNT0064", "MH-F2W-CNT0065",
+		   "MH-F2W-CNT0068", "MH-F2W-CNT0067", "MH-F2W-CNT0066",
+		   "ML-F3W-CIH0190", "ML-F3W-CIH0191", "ML-F3W-CIH0192", "ML-F3W-CIH0193",
+		   "ML-F3W-CIH0194", "ML-F3W-CIH0196", "ML-F3W-CIH0197", "ML-F3W-CIH0198"]
+    }
+}

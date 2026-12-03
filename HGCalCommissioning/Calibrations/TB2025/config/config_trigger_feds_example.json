@@ -1,0 +1,9 @@
+{
+    "*": {
+        "tdaqHeaderMarker" : "0xCAFECAFE",
+        "tdaqFlag" : [1,0,1,2],
+        "neconts" : [3,0,2,0],
+        "econtSwapOffset" : [0,0,0,1,-1],
+        "_comment": "This is written following https://github.com/cms-data/Geometry-HGCalMapping/blob/main/ModuleMaps/modulelocator_trigger_test.txt"
+    }
+}

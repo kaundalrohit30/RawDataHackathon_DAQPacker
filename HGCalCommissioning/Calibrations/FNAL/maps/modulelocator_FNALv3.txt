@@ -1,0 +1,11 @@
+plane u v irot typecode econdidx captureblock captureblockidx slinkidx fedid zside
+27 6  3 4 ML-F3W-FNAL1  0 0 0 0 2210 -1
+27 7  4 4 ML-F3W-FNAL2  1 0 0 0 2210 -1
+2  8  5 4 ML-F3W-FNAL3  2 0 0 0 2210 -1
+27 9  6 4 ML-F3W-FNAL4  3 0 0 0 2210 -1
+27 10 7 4 ML-F3W-FNAL5  4 0 0 0 2210 -1
+27 6  4 4 ML-F3W-FNAL6  5 0 0 0 2210 -1
+27 7  5 4 ML-F3W-FNAL7  6 0 0 0 2210 -1
+27 8  6 4 ML-F3W-FNAL8  7 0 0 0 2210 -1
+27 9  7 4 ML-F3W-FNAL9  8 0 0 0 2210 -1
+27 10 8 4 ML-F3W-FNAL10 9 0 0 0 2210 -1

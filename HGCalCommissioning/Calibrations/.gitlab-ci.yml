@@ -1,0 +1,62 @@
+image: gitlab-registry.cern.ch/cms-cloud/cmssw-docker/al9-cms
+
+stages:
+- Static analysis
+- Update DB
+
+.python_requirements:
+  before_script:
+    - shopt -s expand_aliases
+    - python3 --version
+    - python3 -m pip install --upgrade pip
+    - python3 -m venv .venv
+    - source .venv/bin/activate
+    - python3 -m pip install -r requirements.txt
+
+consistency-checks:
+  stage: Static analysis
+  only: 
+    - merge_requests
+  extends: .python_requirements
+  needs: []
+  script:
+    - python3 -m mypy test/*.py
+    - python3 -m black test/*.py
+    - python3 test/checkJsonValidity.py
+  allow_failure: false
+
+db-credentials:
+  image: registry.gitlab.com/gitlab-org/cli:latest
+  stage: Update DB
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+      when: always
+    - when: never
+  script:
+    - glab auth login --job-token $CI_JOB_TOKEN --hostname $CI_SERVER_FQDN --api-protocol $CI_SERVER_PROTOCOL
+    - glab -R "$CI_PROJECT_PATH" securefile download --name "mysql.env"
+  artifacts:
+    paths:
+      - mysql.env
+  allow_failure: false
+
+db-update:
+  stage: Update DB
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+      when: always
+    - when: always
+  extends: .python_requirements
+  needs:
+    - job: db-credentials
+      artifacts: true
+      optional: true
+  script:
+    - echo "Updating the Eras DB"
+    - |
+      if [ "$CI_COMMIT_BRANCH" = "master" ]; then
+        python test/eras_dbhandler.py -e mysql.env --eras-json eras_map.json --forceUpdate --dbname Eras
+      else
+        python test/eras_dbhandler.py --eras-json eras_map.json --forceUpdate
+      fi
+  allow_failure: false

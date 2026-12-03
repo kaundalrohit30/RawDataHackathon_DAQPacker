@@ -1,0 +1,18 @@
+{
+  "ML-F3WX-IH0016": {
+	"headerMarker": "0x154",
+	"CalibrationSC": [0, 0, 0, 0, 0, 0]
+  },
+  "ML-F3WX-IH001*": {
+	"headerMarker": "0x154",
+	"CalibrationSC": [0, 0, 0, 0, 0, 0]
+  },
+  "ML-R3*": {
+	"headerMarker": "0x154",
+	"CalibrationSC": [0, 0, 0]
+  },
+  "*": {
+	"headerMarker": "0x154",
+	"CalibrationSC": [0, 0, 0, 0, 0, 0]
+  }
+}

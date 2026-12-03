@@ -1,0 +1,2 @@
+plane cassette u v irot typecode econdidx captureblock captureblockidx slinkidx fedid econtidx trig_fedid zside
+44 1 0 0 1 TL-L44S1 9 4 4 0 2171 -1 -1 -1

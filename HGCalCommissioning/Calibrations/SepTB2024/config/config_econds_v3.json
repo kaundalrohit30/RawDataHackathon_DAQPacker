@@ -1,0 +1,18 @@
+{
+  "MH-F*": {
+	"headerMarker": "0x154",
+	"CalibrationSC": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  },
+  "ML-F*": {
+	"headerMarker": "0x154",
+	"CalibrationSC": [0, 0, 0, 0, 0, 0]
+  },
+  "ML-R*": {
+	"headerMarker": "0x154",
+	"CalibrationSC": [0, 0, 0]
+  },
+  "*": {
+	"headerMarker": "0x154",
+	"CalibrationSC": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  }
+}

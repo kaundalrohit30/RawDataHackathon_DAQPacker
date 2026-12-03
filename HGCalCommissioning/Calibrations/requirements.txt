@@ -1,0 +1,6 @@
+mypy
+black
+dotenv
+mysql-connector-python
+questionary
+rich

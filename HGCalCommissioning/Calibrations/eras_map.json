@@ -1,0 +1,281 @@
+[
+   {
+    "Era":"P5",
+    "Description":"CERN CAF configurations 2026",
+    "Versions" : {
+      "v4" : {
+        "OnlineEra":"P5-CEE-13-C00-L25/v1", 
+        "Modules":"P5/maps/modulelocator_P5v4.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v5" : {
+        "OnlineEra":"P5-CEE-13-C00-L26/v1", 
+        "Modules":"P5/maps/modulelocator_P5v5.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v9" : {
+        "OnlineEra":"P5-CEE-13-C00-L25/v2", 
+        "Modules":"P5/maps/modulelocator_P5v9.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v10" : {
+        "OnlineEra":"P5-CEE-13-C00-L26/v2", 
+        "Modules":"P5/maps/modulelocator_P5v10.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v11" : {
+        "OnlineEra":"P5-CEE-13-C00/v2", 
+        "Modules":"P5/maps/modulelocator_P5v11.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v12" : {
+        "OnlineEra":"P5-CEE-13-C00-L25/v3",
+        "Modules":"P5/maps/modulelocator_P5v12.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v13" : {
+        "OnlineEra":"P5-CEE-13-C00-L26/v3",
+        "Modules":"P5/maps/modulelocator_P5v13.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v14" : {
+        "OnlineEra":"P5-CEE-13-C00/v3",
+        "Modules":"P5/maps/modulelocator_P5v14.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v15" : {
+        "OnlineEra":"P5-CEE-13-C00-L25/v4",
+        "Modules":"P5/maps/modulelocator_P5v15.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v16" : {
+        "OnlineEra":"P5-CEE-13-C01-L26/v1",
+        "Modules":"P5/maps/modulelocator_P5v16.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v17" : {
+        "OnlineEra":"P5-CEE-13-C01/v1",
+        "Modules":"P5/maps/modulelocator_P5v17.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v18" : {
+        "OnlineEra":"P5-CEE-13-C02-L25/v1",
+        "Modules":"P5/maps/modulelocator_P5v18.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v19" : {
+        "OnlineEra":"P5-CEE-13-C02-L26/v1",
+        "Modules":"P5/maps/modulelocator_P5v19.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v20" : {
+        "OnlineEra":"P5-CEE-13-C02/v1",
+        "Modules":"P5/maps/modulelocator_P5v20.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v21" : {
+        "OnlineEra":"P5-CEE-13-C03-L25/v1",
+        "Modules":"P5/maps/modulelocator_P5v21.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v22" : {
+        "OnlineEra":"P5-CEE-13-C03-L26/v1",
+        "Modules":"P5/maps/modulelocator_P5v22.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v23" : {
+        "OnlineEra":"P5-CEE-13-C03/v1",
+        "Modules":"P5/maps/modulelocator_P5v23.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v24" : {
+        "OnlineEra":"P5-CEE-13-C04-L25/v1",
+        "Modules":"P5/maps/modulelocator_P5v24.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      }	,
+      "v25" : {
+        "OnlineEra":"P5-CEE-13-C03/v2",
+        "Modules":"P5/maps/modulelocator_P5v25.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v26" : {
+        "OnlineEra":"P5-CEE-13-C00-L25/v5",
+        "Modules":"P5/maps/modulelocator_P5v26.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v27" : {
+        "OnlineEra":"P5-CEE-Tom/v1",
+        "Modules":"P5/maps/modulelocator_P5v27.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v28" : {
+        "OnlineEra":"P5-CEE-13-C00/v4",
+        "Modules":"P5/maps/modulelocator_P5v28.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v29" : {
+        "OnlineEra":"P5-CEE-13-C02-L26/v2",
+        "Modules":"P5/maps/modulelocator_P5v29.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v30" : {
+        "OnlineEra":"P5-CEE-13-C02/v2",
+        "Modules":"P5/maps/modulelocator_P5v30.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v31" : {
+        "OnlineEra":"P5-CEE-13-C04-L26/v1",
+        "Modules":"P5/maps/modulelocator_P5v31.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v32" : {
+        "OnlineEra":"P5-CEE-13-C04/v1",
+        "Modules":"P5/maps/modulelocator_P5v32.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v33" : {
+        "OnlineEra":"P5-CEE-13-C00/v5",
+        "Modules":"P5/maps/modulelocator_P5v33.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v34" : {
+        "OnlineEra":"P5-CEE-13-C01/v2",
+        "Modules":"P5/maps/modulelocator_P5v34.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v35" : {
+        "OnlineEra":"P5-CEE-13-C02/v3",
+        "Modules":"P5/maps/modulelocator_P5v35.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v36" : {
+        "OnlineEra":"P5-CEE-13-C03/v3",
+        "Modules":"P5/maps/modulelocator_P5v36.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v37" : {
+        "OnlineEra":"P5-CEE-13-C04/v2",
+        "Modules":"P5/maps/modulelocator_P5v37.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      },
+      "v38" : {
+        "OnlineEra":"P5-CEE-13-C05/v1",
+        "Modules":"P5/maps/modulelocator_P5v38.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt"
+      }
+    },
+    "OnlineConfig":[
+        { "Type":"FEDConfig", "Payload":"P5/config/config_feds_v1.json"},
+        { "Type":"ModConfig", "Payload":"P5/config/config_econds_v1.json"},
+	      { "Type":"TFEDConfig", "Payload":"P5/config/config_trigger_feds_v4.json"},
+        { "Type":"TModConfig", "Payload":"P5/config/config_trigger_econts_v10.json"}
+    ],
+    "RecoConfig": [
+        {"Type":"EnergyLoss", "Payload":"P5/calib/hgcal_energyloss_trivial.json"},
+        {"Type":"RecHitCalib", "Payload":"P5/calib/level0_calib_params_test.json"},
+        {"Run":22000070, "Type":"RecHitCalib", "Payload":"P5/calib/level0_calib_params_CEE_13_C3_v1.json"}
+    ]
+  },
+  {
+    "Era":"TB2026",
+    "Description":"PS and H2 test beams May-June 2026",
+    "Versions" : {
+      "v1": { 
+        "OnlineEra":"TB2026-Sep-10LD-SiPM/v2", 
+        "Modules":"TB2026/maps/modulelocator_v1.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt",
+        "SiPMCells":"TB2026/maps/channels_sipmontile_tb.hgcal.txt"
+      },
+       "v2": { 
+        "OnlineEra":"TB2026-11LD-SiPM/v1", 
+        "Modules":"TB2026/maps/modulelocator_v4.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt",
+        "SiPMCells":"TB2026/maps/channels_sipmontile_tb.hgcal.txt"
+       },
+       "v4": { 
+        "OnlineEra":"TB2026-11LD-SiPM/v1", 
+        "Modules":"TB2026/maps/modulelocator_v4.txt",
+        "SiCells":"P5/maps/WaferCellMapTraces.txt",
+        "SiPMCells":"TB2026/maps/channels_sipmontile_tb.hgcal.txt"
+       }
+    },
+    "OnlineConfig":[
+        { "Type":"FEDConfig", "Payload":"P5/config/config_feds_v1.json"},
+        { "Type":"ModConfig", "Payload":"TB2026/config/config_econds_v1.json"},
+	{ "Type":"TFEDConfig", "Payload":"TB2026/config/config_trigger_feds_v4.json"},
+        { "Type":"TModConfig", "Payload":"TB2026/config/config_trigger_econts_v4.json"}
+    ],
+    "RecoConfig": [
+        {"Type":"EnergyLoss", "Payload":"TB2026/calib/hgcal_energyloss.json"},
+        {"Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_trivial.json"},
+        {"Run":116190, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_116190.json"},
+        {"Run":116486, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_trivial.json"},
+	{"Run":117136, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_117136.json"},
+	{"Run":118194, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118194.json"},
+	{"Run":118212, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118212.json"},
+	{"Run":118243, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118243.json"},
+	{"Run":118254, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118254.json"},
+	{"Run":118265, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118265.json"},
+	{"Run":118270, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118270.json"},
+	{"Run":118271, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118271.json"},
+	{"Run":118286, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118286.json"},
+	{"Run":118318, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118318.json"},
+	{"Run":118705, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118705.json"},
+	{"Run":118708, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118708.json"},
+	{"Run":116753, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_116753.json"},
+	{"Run":116759, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_116759.json"},
+	{"Run":116962, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_116962.json"},
+	{"Run":117008, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_117008.json"},
+	{"Run":117117, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_117117.json"},
+	{"Run":117136, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_117136.json"},
+	{"Run":117138, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_117138.json"},
+	{"Run":117139, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_117139.json"},
+	{"Run":117276, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_117276.json"},
+	{"Run":118361, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118361.json"},
+	{"Run":118141, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118141.json"},
+	{"Run":118151, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118151.json"},
+	{"Run":118172, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118172.json"},
+	{"Run":118187, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118187.json"},
+	{"Run":118190, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118190.json"},
+	{"Run":118420, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118420.json"},
+	{"Run":118452, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118452.json"},
+	{"Run":118483, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118483.json"},
+	{"Run":118484, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118484.json"},
+	{"Run":118485, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118485.json"},
+	{"Run":118628, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118628.json"},
+	{"Run":118650, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118693.json"},	
+	{"Run":118667, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118667.json"},
+	{"Run":118688, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118688.json"},
+	{"Run":118693, "Type":"RecHitCalib", "Payload":"TB2026/calib/level0_calib_118693.json"}
+    ]
+  },
+  {
+    "Era":"TB2025",
+    "Description": "H2 test beam Sep 2025",
+    "Versions" : {
+      "v1": {"OnlineEra": "TB2025-ROCv3C-3LD3HD/v1", "Modules":"TB2025/maps/modulelocator_v1.txt"},
+      "v2": {"OnlineEra": "TB2025-Sep-12LD/v1",      "Modules":"TB2025/maps/modulelocator_v2.txt"},
+      "v3": {"OnlineEra": "TB2025-Sep-12LD/v2",      "Modules":"TB2025/maps/modulelocator_v3.txt"},
+	    "v4": {"OnlineEra": "TB2025-Sep-6LD/v1",       "Modules":"TB2025/maps/modulelocator_v4.txt"},
+      "v5": {"OnlineEra": "TB2025-Sep-8LD/v1",       "Modules":"TB2025/maps/modulelocator_v5.txt"},
+      "v6": {"OnlineEra": "TB2025-Sep-10LD/v1",      "Modules":"TB2025/maps/modulelocator_v6.txt"},
+      "v7": {
+        "OnlineEra": "TB2025-Sep-10LD1TB/v1", 
+        "Modules":"TB2025/maps/modulelocator_v7.txt",
+        "SiPMCells" : "TB2025/maps/channels_sipmontile_tb.hgcal.txt"
+      }
+    },
+    "OnlineConfig": [
+      { "Type": "FEDConfig", "Payload": "TB2025/config/config_feds_v1.json"},
+      { "Type": "ModConfig", "Payload": "TB2025/config/config_econds_v1.json"}
+    ],
+    "RecoConfig": [
+	    { "Type": "EnergyLoss", "Payload": "TB2025/calib/hgcal_energyloss_setup1_v1.json"},
+	    { "Type": "RecHitCalib", "Payload": "TB2025/calib/level0_calib_params_v0.json"},
+	    { "Run": 110800, "Type": "RecHitCalib", "Payload": "TB2025/calib/level0_calib_params_v1.json"},
+	    { "Run": 110937, "Type": "RecHitCalib", "Payload": "TB2025/calib/level0_calib_params_v2.json"},
+	    { "Run": 111338, "Type": "RecHitCalib", "Payload": "TB2025/calib/level0_calib_params_v3.json"},
+	    { "Run": 112042, "Type": "RecHitCalib", "Payload": "TB2025/calib/level0_calib_params_v4.json"}
+    ]
+  }
+]
